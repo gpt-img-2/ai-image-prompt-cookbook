@@ -4,7 +4,7 @@
   "sourceSite": "https://image3.org",
   "generatedAt": "2026-06-07T10:19:27.739Z",
   "license": "CC BY 4.0",
-  "total": 114,
+  "total": 115,
   "prompts": [
     {
       "id": "ai-nvzhuang-tishici-template-01",
@@ -2163,6 +2163,17 @@
       "scenario": "社媒广告、短视频封面、投流创意。",
       "prompt": "生成一张信息流广告海报，主体是[产品/服务]，3 秒内能看懂卖点。大标题为“[广告语]”，主体占画面 55%，背景干净有对比。不要添加长段文案、虚假承诺、随机按钮文字或水印。",
       "sourceUrl": "https://image3.org/zh/prompts/poster-design"
+    },
+    {
+      "id": "poster-design-template-11",
+      "type": "template",
+      "language": "zh",
+      "category": "广告海报",
+      "slug": "poster-design",
+      "title": "用授权商品参考照做可印菜单海报",
+      "scenario": "线下小店上新、首份可打印菜单海报样稿。",
+      "prompt": "以授权的[商品参考图]为主体，为[获准的门店名称]设计一张[印刷比例]竖版菜单海报底图。保持实物外形、配色、杯身标签位置和包装比例，使用[季节/光线/背景]营造氛围。商品位于下半部，右上保留完整文字区。价格、活动日期和新增标志均不生成，后期依据商家确认的材料手工排版。",
+      "sourceUrl": "https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx"
     }
   ]
 }
